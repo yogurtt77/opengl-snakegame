@@ -1,0 +1,14 @@
+{
+  "name": "worm-game",
+  "version": "1.0.0",
+  "description": "3D Worm Game with Normal Maps using Modern OpenGL",
+  "main": "index.js",
+  "scripts": {
+    "install-deps": "brew install glfw glew glm",
+    "build": "mkdir -p build && cd build && cmake .. && make",
+    "run": "cd build && ./WormGame"
+  },
+  "keywords": ["opengl", "game", "3d", "worm"],
+  "author": "",
+  "license": "MIT"
+}
