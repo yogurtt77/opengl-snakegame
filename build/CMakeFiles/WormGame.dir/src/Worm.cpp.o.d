@@ -794,6 +794,33 @@ CMakeFiles/WormGame.dir/src/Worm.cpp.o: \
   /opt/homebrew/include/glm/./ext/../detail/type_vec3.hpp \
   /opt/homebrew/include/glm/./ext/../detail/type_vec3.inl \
   /opt/homebrew/include/glm/./ext/../detail/compute_vector_relational.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/compute_vector_decl.hpp \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/functional \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_negate.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/bind.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binder1st.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binder2nd.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/mem_fn.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/mem_fun_ref.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_binary_function.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_unary_function.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/unary_negate.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/function.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/builtin_new_allocator.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/strip_signature.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/boyer_moore_searcher.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_map \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/is_transparent.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__hash_table \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/can_extract_key.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_const_ref.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/erase_if_container.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/ranges_iterator_traits.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__node_handle \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/default_searcher.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/not_fn.h \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
+  /opt/homebrew/include/glm/./ext/../detail/_vectorize.hpp \
   /opt/homebrew/include/glm/./ext/vector_bool3_precision.hpp \
   /opt/homebrew/include/glm/./ext/vector_float3.hpp \
   /opt/homebrew/include/glm/./ext/vector_float3_precision.hpp \
@@ -861,6 +888,23 @@ CMakeFiles/WormGame.dir/src/Worm.cpp.o: \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/type_mat3x3.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/type_mat3x3.inl \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../matrix.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../common.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/qualifier.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/_fixes.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/func_common.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../vector_relational.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/qualifier.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/setup.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/func_vector_relational.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/compute_common.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/setup.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/type_vec1.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/type_vec1.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/./compute_vector_relational.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/type_vec2.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/type_vec3.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/type_vec4.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/_vectorize.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_double3x3_precision.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_float3x3.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_float3x3_precision.hpp \
@@ -890,32 +934,22 @@ CMakeFiles/WormGame.dir/src/Worm.cpp.o: \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_double4x4.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/type_mat4x4.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/type_mat4x4.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../geometric.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/func_geometric.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../exponential.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/type_vec1.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/type_vec2.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/type_vec3.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/type_vec4.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/func_exponential.inl \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/../vector_relational.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../detail/_vectorize.hpp \
+  /opt/homebrew/include/glm/./ext/../detail/.././ext/../detail/../detail/../common.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_double4x4_precision.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_float4x4.hpp \
   /opt/homebrew/include/glm/./ext/../detail/.././ext/matrix_float4x4_precision.hpp \
   /opt/homebrew/include/glm/./ext/../detail/../detail/func_matrix.inl \
   /opt/homebrew/include/glm/./ext/../detail/../detail/../geometric.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/type_vec3.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/func_geometric.inl \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../exponential.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/type_vec1.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/qualifier.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/type_vec1.inl \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/./compute_vector_relational.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/type_vec2.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/type_vec3.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/type_vec4.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/func_exponential.inl \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/../vector_relational.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/../detail/qualifier.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/../detail/setup.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/../detail/func_vector_relational.inl \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/_vectorize.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../common.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/_fixes.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/func_common.inl \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/compute_common.hpp \
-  /opt/homebrew/include/glm/./ext/../detail/../detail/../detail/../detail/setup.hpp \
   /opt/homebrew/include/glm/./ext/matrix_double2x2_precision.hpp \
   /opt/homebrew/include/glm/./ext/matrix_float2x2.hpp \
   /opt/homebrew/include/glm/./ext/matrix_float2x2_precision.hpp \
@@ -1088,31 +1122,6 @@ CMakeFiles/WormGame.dir/src/Worm.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/deque.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/queue.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/deque \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/functional \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binary_negate.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/bind.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binder1st.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/binder2nd.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/mem_fn.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/mem_fun_ref.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_binary_function.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_unary_function.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/unary_negate.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/function.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/builtin_new_allocator.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/strip_signature.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/boyer_moore_searcher.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_map \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/is_transparent.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__hash_table \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/can_extract_key.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/remove_const_ref.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/erase_if_container.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__iterator/ranges_iterator_traits.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__node_handle \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/default_searcher.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/not_fn.h \
-  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/perfect_forward.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stack \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/print \

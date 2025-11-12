@@ -153,6 +153,30 @@ src/3DObject.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/3DObject.cpp.s
 .PHONY : src/3DObject.cpp.s
 
+src/AudioSystem.o: src/AudioSystem.cpp.o
+.PHONY : src/AudioSystem.o
+
+# target to build an object file
+src/AudioSystem.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o
+.PHONY : src/AudioSystem.cpp.o
+
+src/AudioSystem.i: src/AudioSystem.cpp.i
+.PHONY : src/AudioSystem.i
+
+# target to preprocess a source file
+src/AudioSystem.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/AudioSystem.cpp.i
+.PHONY : src/AudioSystem.cpp.i
+
+src/AudioSystem.s: src/AudioSystem.cpp.s
+.PHONY : src/AudioSystem.s
+
+# target to generate assembly for a file
+src/AudioSystem.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/AudioSystem.cpp.s
+.PHONY : src/AudioSystem.cpp.s
+
 src/Camera.o: src/Camera.cpp.o
 .PHONY : src/Camera.o
 
@@ -224,6 +248,30 @@ src/Mesh.s: src/Mesh.cpp.s
 src/Mesh.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/Mesh.cpp.s
 .PHONY : src/Mesh.cpp.s
+
+src/ParticleSystem.o: src/ParticleSystem.cpp.o
+.PHONY : src/ParticleSystem.o
+
+# target to build an object file
+src/ParticleSystem.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o
+.PHONY : src/ParticleSystem.cpp.o
+
+src/ParticleSystem.i: src/ParticleSystem.cpp.i
+.PHONY : src/ParticleSystem.i
+
+# target to preprocess a source file
+src/ParticleSystem.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.i
+.PHONY : src/ParticleSystem.cpp.i
+
+src/ParticleSystem.s: src/ParticleSystem.cpp.s
+.PHONY : src/ParticleSystem.s
+
+# target to generate assembly for a file
+src/ParticleSystem.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WormGame.dir/build.make CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.s
+.PHONY : src/ParticleSystem.cpp.s
 
 src/Shader.o: src/Shader.cpp.o
 .PHONY : src/Shader.o
@@ -333,6 +381,9 @@ help:
 	@echo "... src/3DObject.o"
 	@echo "... src/3DObject.i"
 	@echo "... src/3DObject.s"
+	@echo "... src/AudioSystem.o"
+	@echo "... src/AudioSystem.i"
+	@echo "... src/AudioSystem.s"
 	@echo "... src/Camera.o"
 	@echo "... src/Camera.i"
 	@echo "... src/Camera.s"
@@ -342,6 +393,9 @@ help:
 	@echo "... src/Mesh.o"
 	@echo "... src/Mesh.i"
 	@echo "... src/Mesh.s"
+	@echo "... src/ParticleSystem.o"
+	@echo "... src/ParticleSystem.i"
+	@echo "... src/ParticleSystem.s"
 	@echo "... src/Shader.o"
 	@echo "... src/Shader.i"
 	@echo "... src/Shader.s"

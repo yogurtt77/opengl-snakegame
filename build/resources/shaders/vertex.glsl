@@ -12,10 +12,12 @@ out vec2 TexCoord;
 out vec3 Tangent;
 out vec3 Bitangent;
 out mat3 TBN;
+out vec4 FragPosLightSpace;
 
 uniform mat4 model;
 uniform mat4 view;
 uniform mat4 projection;
+uniform mat4 lightSpaceMatrix;
 
 void main()
 {
@@ -29,6 +31,9 @@ void main()
     
     // Создаем TBN матрицу (Tangent-Bitangent-Normal)
     TBN = mat3(normalize(Tangent), normalize(Bitangent), normalize(Normal));
+    
+    // Вычисляем позицию в пространстве света для теней
+    FragPosLightSpace = lightSpaceMatrix * vec4(FragPos, 1.0);
     
     gl_Position = projection * view * vec4(FragPos, 1.0);
 }

@@ -184,6 +184,34 @@ CMakeFiles/WormGame.dir/src/3DObject.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WormGame.dir/src/3DObject.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nurlybek/Desktop/opengle-mid/src/3DObject.cpp -o CMakeFiles/WormGame.dir/src/3DObject.cpp.s
 
+CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o: CMakeFiles/WormGame.dir/flags.make
+CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o: /Users/nurlybek/Desktop/opengle-mid/src/ParticleSystem.cpp
+CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o: CMakeFiles/WormGame.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nurlybek/Desktop/opengle-mid/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o -MF CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o.d -o CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o -c /Users/nurlybek/Desktop/opengle-mid/src/ParticleSystem.cpp
+
+CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/nurlybek/Desktop/opengle-mid/src/ParticleSystem.cpp > CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.i
+
+CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nurlybek/Desktop/opengle-mid/src/ParticleSystem.cpp -o CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.s
+
+CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o: CMakeFiles/WormGame.dir/flags.make
+CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o: /Users/nurlybek/Desktop/opengle-mid/src/AudioSystem.cpp
+CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o: CMakeFiles/WormGame.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/nurlybek/Desktop/opengle-mid/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o -MF CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o.d -o CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o -c /Users/nurlybek/Desktop/opengle-mid/src/AudioSystem.cpp
+
+CMakeFiles/WormGame.dir/src/AudioSystem.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WormGame.dir/src/AudioSystem.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/nurlybek/Desktop/opengle-mid/src/AudioSystem.cpp > CMakeFiles/WormGame.dir/src/AudioSystem.cpp.i
+
+CMakeFiles/WormGame.dir/src/AudioSystem.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WormGame.dir/src/AudioSystem.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/nurlybek/Desktop/opengle-mid/src/AudioSystem.cpp -o CMakeFiles/WormGame.dir/src/AudioSystem.cpp.s
+
 # Object files for target WormGame
 WormGame_OBJECTS = \
 "CMakeFiles/WormGame.dir/src/main.cpp.o" \
@@ -193,7 +221,9 @@ WormGame_OBJECTS = \
 "CMakeFiles/WormGame.dir/src/Camera.cpp.o" \
 "CMakeFiles/WormGame.dir/src/Texture.cpp.o" \
 "CMakeFiles/WormGame.dir/src/Mesh.cpp.o" \
-"CMakeFiles/WormGame.dir/src/3DObject.cpp.o"
+"CMakeFiles/WormGame.dir/src/3DObject.cpp.o" \
+"CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o" \
+"CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o"
 
 # External object files for target WormGame
 WormGame_EXTERNAL_OBJECTS =
@@ -206,13 +236,15 @@ WormGame: CMakeFiles/WormGame.dir/src/Camera.cpp.o
 WormGame: CMakeFiles/WormGame.dir/src/Texture.cpp.o
 WormGame: CMakeFiles/WormGame.dir/src/Mesh.cpp.o
 WormGame: CMakeFiles/WormGame.dir/src/3DObject.cpp.o
+WormGame: CMakeFiles/WormGame.dir/src/ParticleSystem.cpp.o
+WormGame: CMakeFiles/WormGame.dir/src/AudioSystem.cpp.o
 WormGame: CMakeFiles/WormGame.dir/build.make
 WormGame: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework
 WormGame: /opt/homebrew/lib/libglfw.3.4.dylib
 WormGame: /opt/homebrew/lib/libGLEW.2.2.0.dylib
 WormGame: /opt/homebrew/lib/libglm.dylib
 WormGame: CMakeFiles/WormGame.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/nurlybek/Desktop/opengle-mid/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable WormGame"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/nurlybek/Desktop/opengle-mid/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable WormGame"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/WormGame.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
